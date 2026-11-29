@@ -1,0 +1,75 @@
+ Every single OSTs can be found here. A playlist can be found on my channel (@sheep_catgirl) otherwise.
+
+
+Menu
+**************************************************************************************************************************************
+ "Insouciance Scantness" (SMG_title_strm) -> [Limbus Company OST - Recall]  //  *Main Menu track*
+
+
+ "Inaneness" (SMG_fileselect_strm) -> [Limbus Company OST - Affliction]  //  *Chosing a save file track*
+**************************************************************************************************************************************
+
+
+
+Comet Observatory
+**************************************************************************************************************************************
+ "Ineffable Persuasion" (SMG_astroout01_strm) -> [Limbus Company OST - Endless Death]  //  *Comet Observatory track*
+**************************************************************************************************************************************
+
+
+
+Level
+**************************************************************************************************************************************
+ "Trivial Establishing" (SMG_galaxy17_strm) -> [Limbus Company OST - Punctum]  //  *First level - Florid section track*
+
+
+ "Antecedently Prepossessing" (SMG_galaxy016_multi) -> [Hollow Knight Silksong OST - Greymoor]  //  *First level - Dowse section track*
+
+ "Halcyon Flurries" (SMG_galaxy016_multi) -> [Hollow Knight Silksong OST - Mount Fay]  //  *First level - Firn section track*
+
+
+ "Scourged Heartstrings" (SMG_galaxy11_multi) -> [Limbus Company OST - Never Look Back]  //  *First/Second level - Molten section track*
+
+-------------------------------------------
+
+ "Addlepated Conundrums" (SMG_galaxy18_strm) -> [Limbus Company OST - Enough Height to Fall]  //  *Second level - Pulchritude track*
+
+ "Chortle Sepulchre" (SMG_galaxy19_strm) -> [Limbus Company OST - Le Rouge et Le Noir]  //  *Second/Third level - Reverance/Sepulchre track* (Graveyard part for 3rd level)
+
+-------------------------------------------
+
+ "Proclivity To Extricate" (SMG_galaxy20_strm) -> [Limbus Company OST - Reason Black]  //  *Third level - Terrane track* (All before Sepulchre)
+
+ "Perduring Trice" (SMG_galaxy21_strm) -> [Limbus Company OST - Studium]  //  *Third level - Abidance track* (End of Sepulchre/Patricia dialogues)
+
+ "UnalikeReceptiveness" (SMG_galaxy22_strm) -> [Limbus Company OST - Studium]  //  *Third level - Perplexity track* (Ending parts)
+
+
+**************************************************************************************************************************************
+
+
+
+Boss
+**************************************************************************************************************************************
+ "Repose Desisting" (SMG_galaxy_inter_strm) -> [Limbus Company OST - Canto X Boss 3 Battle Theme 2]  //  *Interlude of Fiery Piranha track*
+
+ "Perusing Your Contiguity" (SMG_boss03a_strm) -> [Limbus Company OST - Canto X Boss 4 Battle Theme 1]  //  *Fiery Piranha Phase 1 track*
+
+ "Deprecating Your Perusal" (SMG_boss03b_strm) -> [Limbus Company OST - Canto X Boss 4 Battle Theme 2]  //  *Fiery Piranha Phase 2 track*
+
+
+
+ "Husky Umbrage" (SMG_boss09a_multi) -> [Limbus Company OST - Canto X Boss 5 Battle Theme 2]  //  *Bouldergeist Phase 1 track*
+
+ "Stupendous Botheration" (SMG_boss09b_multi) -> [Limbus Company OST - Canto X Boss 5 Battle Theme 3]  //  *Bouldergeist Phase 2 track*
+**************************************************************************************************************************************
+
+
+
+Others
+**************************************************************************************************************************************
+ "Fulgent Coruscation" (SMG_ev_starchance_strm) -> [Limbus Company OST - Mise-en-scène]  //  *Power Star spawned track*
+
+
+ "Earned Encomium" (SMG_galaxy24_multi) -> [Limbus Company OST - Sisyphe Emporium]  //  *Going back to the observatory with a Power Star track*
+**************************************************************************************************************************************

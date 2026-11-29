@@ -1,0 +1,270 @@
+{
+    "Classes": [
+        {
+            "InternalName": "SwitchBox",
+            "Notes": "An unused red and pink ? Block that activates a switch when destroyed.",
+            "Games": 4,
+            "Progress": 2,
+            "Parameters": {
+                "SW_DEAD": {
+                    "Games": 4,
+                    "Description": "Gets activated after the player hits the box."
+                }
+            }
+        },
+        {
+            "InternalName": "ForceMorphArea",
+            "Notes": "An area which can turn the player into any power-up in the game. It can also be used to get rid of a Power-Up.",
+            "Games": 4,
+            "Progress": 2,
+            "Parameters": {
+                "Obj_arg0": {
+                    "Name": "Power-Up Selection",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "Selection of Power-Ups to use.",
+                    "Values": [
+                        {
+                            "Value": "-1",
+                            "Notes": "None"
+                        },
+                        {
+                            "Value": "0",
+                            "Notes": "None"
+                        },
+                        {
+                            "Value": "1",
+                            "Notes": "Rainbow Star"
+                        },
+                        {
+                            "Value": "2",
+                            "Notes": "Fire Flower"
+                        },
+                        {
+                            "Value": "3",
+                            "Notes": "Ice Flower"
+                        },
+                        {
+                            "Value": "4",
+                            "Notes": "Bee Mushroom"
+                        },
+                        {
+                            "Value": "5",
+                            "Notes": "Spring Mushroom"
+                        },
+                        {
+                            "Value": "6",
+                            "Notes": "Boo Mushroom"
+                        },
+                        {
+                            "Value": "7",
+                            "Notes": "Flying Star"
+                        }
+                    ]
+                },
+                "SW_A": {
+                    "Games": 4
+                }
+            }
+        },
+        {
+            "InternalName": "TimeAttackClock",
+            "Notes": "A stopwatch that adds additional seconds to the Comet timer.",
+            "Games": 4,
+            "Progress": 2,
+            "Parameters": {
+                "Obj_arg0": {
+                    "Name": "Time",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "The amounts of time the clock will use. If Obj_arg1 is set, this arguement will be able to reduce the amount of time instead."
+                },
+                "Obj_arg1": {
+                    "Name": "Reduce Time",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "If set, time will be able to be reduced instead."
+                },
+                "Obj_arg2": {
+                    "Name": "Shadow Calculation",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "Specifies whether shadow calculation will be enabled or disabled.",
+                    "Values": [
+                        {
+                            "Value": "-1",
+                            "Notes": "Enable shadow calculation"
+                        },
+                        {
+                            "Value": "0",
+                            "Notes": "Disable shadow calculation"
+                        }
+                    ]
+                },
+                "Obj_arg3": {
+                    "Name": "Color Frame",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "The different types of colors the clock will use.",
+                    "Values": [
+                        {
+                            "Value": "-1",
+                            "Notes": "Green"
+                        },
+                        {
+                            "Value": "0",
+                            "Notes": "Green"
+                        },
+                        {
+                            "Value": "1",
+                            "Notes": "Blue"
+                        },
+                        {
+                            "Value": "2",
+                            "Notes": "Orange"
+                        },
+                        {
+                            "Value": "3",
+                            "Notes": "Red"
+                        }
+                    ]
+                },
+                "SW_APPEAR": {
+                    "Games": 4
+                }
+            }
+        },
+        {
+            "InternalName": "RedBlueTurnBlock",
+            "Notes": "A platform that flips around when SW_A gets activated. If the switch gets deactivated again, the platform returns to its original placement.",
+            "Games": 4,
+            "Progress": 2,
+            "Parameters": {
+                "Obj_arg0": {
+                    "Name": "Rotation Duration",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "If set, the amounts of time the flip will take either be reduced, or increased. Default is 40"
+                },
+                "Obj_arg1": {
+                    "Name": "Target Rotation X",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "If set, time will be able to be reduced instead."
+                },
+                "Obj_arg2": {
+                    "Name": "Target Rotation Y",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "Specifies whether shadow calculation will be enabled or disabled."
+                },
+                "Obj_arg3": {
+                    "Name": "Target Rotation Z",
+                    "Type": "Float",
+                    "Games": 4,
+                    "Description": "The different types of colors the clock will use."
+                },
+                "SW_A": {
+                    "Games": 4
+                }
+            }
+        },
+        {
+            "InternalName": "SpinSwitchArea",
+            "Notes": "An area that toggles a switch when the player uses the Spin Attack inside this area.",
+            "Games": 4,
+            "Progress": 2,
+            "Parameters": {
+                "SW_A": {
+                    "Games": 4
+                }
+            }
+        }
+    ],
+    "Objects": [
+        {
+            "InternalName": "SwitchBox",
+            "ClassNameSMG1": "SwitchBox",
+            "ClassNameSMG2": "SwitchBox",
+            "Name": "Red ? Block",
+            "Notes": "An unused red and pink ? Block that activates a switch when destroyed.",
+            "Category": "levelfeature",
+            "AreaShape": "Any",
+            "ListSMG1": "ObjInfo",
+            "ListSMG2": "ObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        },
+        {
+            "InternalName": "ForceMorphCube",
+            "ClassNameSMG1": "ForceMorphArea",
+            "ClassNameSMG2": "ForceMorphArea",
+            "Name": "Power-Up Area [Cube]",
+            "Notes": "An area which can turn the player into any power-up in the game. It can also be used to get rid of a Power-Up.",
+            "Category": "areas",
+            "AreaShape": "Any",
+            "ListSMG1": "AreaObjInfo",
+            "ListSMG2": "AreaObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        },
+        {
+            "InternalName": "SpinSwitchCube",
+            "ClassNameSMG1": "SpinSwitchArea",
+            "ClassNameSMG2": "SpinSwitchArea",
+            "Name": "Spin Switch Area [Cube]",
+            "Notes": "An area that toggles a switch once the player performs a Spin Attack inside it.",
+            "Category": "areas",
+            "AreaShape": "Any",
+            "ListSMG1": "AreaObjInfo",
+            "ListSMG2": "AreaObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        },
+        {
+            "InternalName": "TimeAttackClock",
+            "ClassNameSMG1": "TimeAttackClock",
+            "ClassNameSMG2": "TimeAttackClock",
+            "Name": "Plus Clock",
+            "Notes": "A large collectable clock that adds any amounts of time to the Comet timer when collected by the player.",
+            "Category": "item",
+            "AreaShape": "Any",
+            "ListSMG1": "ObjInfo",
+            "ListSMG2": "ObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        },
+        {
+            "InternalName": "RedBlueTurnBlock",
+            "ClassNameSMG1": "RedBlueTurnBlock",
+            "ClassNameSMG2": "RedBlueTurnBlock",
+            "Name": "Flip-Swap Platform",
+            "Notes": "A red and blue flipping platform used mainly in Flip-Swap Galaxy.",
+            "Category": "levelfeature",
+            "AreaShape": "Any",
+            "ListSMG1": "ObjInfo",
+            "ListSMG2": "ObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        },
+        {
+            "InternalName": "BenefitItemDash",
+            "ClassNameSMG1": "BenefitItemOneUp",
+            "ClassNameSMG2": "BenefitItemOneUp",
+            "Name": "Dash Mushroom",
+            "Notes": "A red mushroom that can make Mario go faster for a short period of time when it is collected.",
+            "Category": "item",
+            "AreaShape": "Any",
+            "ListSMG1": "ObjInfo",
+            "ListSMG2": "ObjInfo",
+            "File": "Map",
+            "Games": 4,
+            "Progress": 2
+        }
+    ]
+}
