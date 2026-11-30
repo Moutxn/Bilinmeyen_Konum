@@ -1,6 +1,3 @@
-/!\ THE FIRST LEVEL WILL CRASH DUE TO HOW BIG IT IS. IT IS NOT PLAYABLE ON WII. JUST IGNORE THE CRASH. I KNOW IT'S STUPID
-    BUT I GENUINELY DON'T CARE OKAY. IT WON'T AFFECT THE GAMEPLAY OF THE STAR ANYWAY. /!\
-
  This mod was made for the 2nd Anniversary of Blue Eclipse.
  It has a total of 6 Stars and one single Galaxy, which is the Hungry Luma of Terrace.
   > No other Galaxy can be played and no other galaxy is changed.
